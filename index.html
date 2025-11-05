@@ -1,0 +1,182 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Mitra</title>
+  <meta name="description" content="Sports Mitra — Play. Learn. Grow. Cricket, football, badminton and more." />
+  <style>
+    :root{--accent:#1167b1;--accent2:#1fa65a;--bg:#f7fbff;--card:#ffffff;--muted:#555}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#111}
+    
+    /* ?? Header with cricket stadium background */
+    header{
+      position: relative;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1600&q=80')
+        center/cover no-repeat;
+      color:#fff;
+      padding:44px 20px 60px;
+    }
+
+    .container{max-width:1000px;margin:0 auto}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:700;font-size:20px}
+    .nav-links{display:flex;gap:14px}
+    .nav-links a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    .nav-links a:hover{text-decoration:underline}
+
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:26px}
+    .hero .left{flex:1;min-width:260px}
+    .hero h1{font-size:34px;margin:0 0 10px}
+    .hero p{margin:0 0 18px;color:rgba(255,255,255,0.95)}
+    .btn{background:#fff;color:var(--accent);padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    main{padding:36px 20px}
+    section{padding:36px 0}
+    h2{margin:0 0 12px;font-size:22px}
+    p.lead{color:var(--muted);margin:0 0 12px}
+    .grid{display:grid;gap:16px}
+    .two{grid-template-columns:1fr 1fr}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    ul.benefits{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    ul.benefits li{background:var(--card);padding:12px;border-radius:8px;font-weight:600}
+    footer{padding:20px 0;text-align:center;color:var(--muted)}
+    .contact-card{display:flex;flex-direction:column;gap:8px}
+    input, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6}
+    .grid-responsive{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:800px){.grid-responsive{grid-template-columns:1fr 380px}.hero h1{font-size:44px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Sports Mitra</div>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <div class="left">
+          <h1>Play. Learn. Grow.</h1>
+          <p style="max-width:680px">Welcome to <strong>Sports Mitra</strong> — your friendly place for cricket, football, badminton, basketball, athletics and more. We celebrate sport for fitness, teamwork and joy.</p>
+          <a class="btn" href="#contact">Join Now</a>
+        </div>
+        <div style="flex:0 0 320px">
+          <div class="card">
+            <h3 style="margin:0 0 8px">Get started</h3>
+            <p style="margin:0 0 12px;color:var(--muted)">Call or message to join the Sports Mitra community.</p>
+            <div style="font-weight:800;font-size:18px">?? +91 87978 31392</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <div class="card">
+        <h2>About Us</h2>
+        <p class="lead">We are a group of sports enthusiasts who believe playing games builds confidence, fitness and life skills. Sports Mitra aims to introduce people—young and old—to cricket, football, badminton, basketball and athletics through simple tips, events and community play.</p>
+        <div class="grid two" style="margin-top:10px">
+          <div>
+            <p><strong>Our mission:</strong> Make sport accessible, fun and part of daily life.</p>
+            <p><strong>Who it's for:</strong> Beginners, players, parents, and fans who want to learn or join local activities.</p>
+          </div>
+          <div>
+            <p><strong>What we do:</strong></p>
+            <ul style="margin:0;padding-left:18px;color:var(--muted)">
+              <li>Share guides and tips</li>
+              <li>Organize casual matches and events</li>
+              <li>Provide resources for fitness and training</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p class="lead">A quick look at the sports we love — click an image to open full size.</p>
+      <div class="gallery card" style="padding:12px">
+        <a href="https://ibb.co/d0cfLxh1"><img src="https://i.ibb.co/kgyG9vdk/cricket.jpg" alt="cricket" border="0"></a>
+        <a href="https://ibb.co/mFFTKKW7"><img src="https://i.ibb.co/vvvqWWn8/football.jpg" alt="football" border="0"></a>
+        <a href="https://ibb.co/Qj6KzKw6"><img src="https://i.ibb.co/Dg7RsR27/Sports-5.jpg" alt="Sports-5" border="0"></a>
+        <a href="https://ibb.co/j9Z86kXG"><img src="https://i.ibb.co/20YFn34P/Sports-4.jpg" alt="Sports-4" border="0"></a>
+        <a href="https://ibb.co/tTfp5m4N"><img src="https://i.ibb.co/7dctFYXT/running.jpg" alt="running" border="0"></a>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <div class="card">
+        <h2>Benefits of Playing Sports</h2>
+        <p class="lead">Playing sports brings many advantages beyond winning matches. Here are a few:</p>
+        <ul class="benefits">
+          <li>Improves physical fitness and stamina</li>
+          <li>Builds teamwork and leadership skills</li>
+          <li>Reduces stress and boosts mental health</li>
+          <li>Teaches discipline and time management</li>
+          <li>Encourages a healthy, active lifestyle</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card grid-responsive">
+        <div>
+          <h2>Contact Us</h2>
+          <p class="lead">Want to join or have a question? Call or message us — we're happy to help.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <div style="padding:12px;border-radius:8px;background:#f0fbf7;font-weight:700"> +91 87978 31392</div>
+            <div style="padding:12px;border-radius:8px;background:#f6f8ff;color:var(--muted)"> Email: info@sportsmitra.example</div>
+          </div>
+          <p style="margin-top:12px;color:var(--muted)">Or use the quick message form to send a note — we'll respond soon.</p>
+
+          <form onsubmit="event.preventDefault();alert('Thank you! We will contact you at +91 87978 31392 or via email.');" style="margin-top:12px">
+            <input type="text" placeholder="Your name" required />
+            <div style="height:8px"></div>
+            <input type="email" placeholder="Your email" required />
+            <div style="height:8px"></div>
+            <textarea rows="4" placeholder="Message"></textarea>
+            <div style="height:8px"></div>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <aside>
+          <div style="position:sticky;top:20px">
+            <h3 style="margin-top:0">Join Sports Mitra</h3>
+            <p style="color:var(--muted)">Community matches, tips and training sessions. Suitable for beginners and enthusiasts.</p>
+            <div style="margin-top:12px;font-weight:800;">Call: +91 87978 31392</div>
+            <div style="margin-top:12px"><a class="btn" href="#" onclick="window.location='tel:+918797831392'">Call Now</a></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="padding:18px 0">© <strong>Sports Mitra</strong> — Play. Learn. Grow. &nbsp;|&nbsp; Phone: +91 87978 31392</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        var target = document.querySelector(this.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+  </script>
+</body>
+</html>
